@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1159,
+  "structure": "umbrella",
+  "slug": "bigthingbible-112",
+  "project": "roadside-attractions-australia-myths-4bffea92f708747220ce28e93e",
+  "parent_t1_ref": "bigthingbible-155",
+  "node_role": "feeder",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "roadside attractions australia myths",
+  "intended_url": "https://sites-e470-2.web.app/roadside-attractions-australia-myths-4bffea92f708747220ce28e93e/",
+  "tier": "T2",
+  "writeback_nonce": "c712de6d81b98066",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bigthingbible-155/",
+      "anchor": "https://sitesau.github.io/bigthingbible-155/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
